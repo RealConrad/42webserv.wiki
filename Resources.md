@@ -2,3 +2,12 @@ List of resources:
 
 1. https://osasazamegbe.medium.com/showing-building-an-http-server-from-scratch-in-c-2da7c0db6cb7
 2. https://beej.us/guide/bgnet/html/split/index.html
+3. https://m4nnb3ll.medium.com/webserv-building-a-non-blocking-web-server-in-c-98-a-42-project-04c7365e4ec7
+
+
+Possibly useful? Didn't seem very helpful at first glance (5 part series):
+Part 1: https://medium.com/@md.abir1203/nuts-and-bolts-of-a-http-webserver-94549992f660
+Part 2: https://medium.com/@md.abir1203/visual-nuts-and-bots-of-a-webserver-282e6034e169
+Part 3: https://medium.com/@md.abir1203/evolution-of-problem-solving-in-web-protocol-443ee3bb35b4
+Part 4: https://medium.com/@md.abir1203/visual-nuts-and-bolts-of-42-webserver-b381abec4df3
+Part 5: https://medium.com/@md.abir1203/visual-nuts-and-bolts-of-webserver-part-5-e53ad45339e2
