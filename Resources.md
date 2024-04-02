@@ -5,6 +5,7 @@ Seems really good:
 2. https://www.youtube.com/watch?v=YwHErWJIh6Y&t=174s
 3. https://www.youtube.com/watch?v=Kc1kwm1WyVM&list=PLPUbh_UILtZW1spXkwszDBN9YhtB0tFKC
 4. https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+5. https://docs.nginx.com/nginx/admin-guide/basic-functionality/managing-configuration-files/
 
 
 Pretty good:
