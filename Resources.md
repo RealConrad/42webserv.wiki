@@ -1,5 +1,12 @@
 List of resources:
 
+Seems really good:
+1. https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa (Need an account)
+2. https://www.youtube.com/watch?v=YwHErWJIh6Y&t=174s
+3. https://www.youtube.com/watch?v=Kc1kwm1WyVM&list=PLPUbh_UILtZW1spXkwszDBN9YhtB0tFKC
+
+
+Pretty good:
 1. https://osasazamegbe.medium.com/showing-building-an-http-server-from-scratch-in-c-2da7c0db6cb7
 2. https://beej.us/guide/bgnet/html/split/index.html
 3. https://m4nnb3ll.medium.com/webserv-building-a-non-blocking-web-server-in-c-98-a-42-project-04c7365e4ec7
