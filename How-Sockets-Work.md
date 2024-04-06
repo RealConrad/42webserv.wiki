@@ -16,8 +16,8 @@ Creates a new socket
 ```cpp
 int socket(int domain, int type, int protocol);
 ```
-- `domain`: Specifies the communication domain, `AF_INET` for IPv4, `AF_INET6` for IPv6. \
-- `type`: Specifies the communication semantics, SOCK_STREAM for `TCP` and SOCK_DGRAM for `UDP` \
+- `domain`: Specifies the communication domain, `AF_INET` for IPv4, `AF_INET6` for IPv6.
+- `type`: Specifies the communication semantics, `SOCK_STREAM` for `TCP` and `SOCK_DGRAM` for `UDP`
 - `protocol`: Specifies the protocol to be used with the socket. Not entirely sure how this works, but normally only a single protocol exists to support a particular socket, so we can just set this as `0` i think.
 
 Read more here: https://man7.org/linux/man-pages/man2/socket.2.html
