@@ -19,6 +19,7 @@ int socket(int domain, int type, int protocol);
 - `domain`: Specifies the communication domain, `AF_INET` for IPv4, `AF_INET6` for IPv6. \
 - `type`: Specifies the communication semantics, SOCK_STREAM for `TCP` and SOCK_DGRAM for `UDP` \
 - `protocol`: Specifies the protocol to be used with the socket. Not entirely sure how this works, but normally only a single protocol exists to support a particular socket, so we can just set this as `0` i think.
+
 Read more here: https://man7.org/linux/man-pages/man2/socket.2.html
 
 Example:
@@ -34,6 +35,7 @@ int bind(int sockfd, const struct sockaddr *addr, socklen_t addrlen);
 - `sockfd`: File descriptor of the socket to be bound.
 - `addr`: A pointer to a `sockaddr` (see below) structure representing the address to bind to
 - `addrlen`: The size of the address structure
+
 Read more here: https://man7.org/linux/man-pages/man2/bind.2.html
 
 What is the `sockaddr` data structure??
@@ -74,6 +76,7 @@ int listen(int sockfd, int backlog);
 ```
 - `sockfd`: The file descriptor of the socket
 - `backlog` The max length of the queue of pending connections. Basically its the number of connections that can be waiting while the process is handling a particular connection. Not sure what we sent this to??
+
 Read more here: https://man7.org/linux/man-pages/man2/listen.2.html
 
 ### accept()
@@ -84,6 +87,7 @@ int accept(int sockfd, struct sockaddr *addr, socklen_t *addrlen);
 - `sockfd`: The file descriptor of the LISTENING socket.
 - `addr`: A pointer to a `sockaddr` structure. Again - we would use `sockaddr_in` for IPv4 etc.
 - `addrlen`: On input, this specifies the amount of space pointed to by addr. On output, it specifies the actual length (in bytes) of the address returned.
+
 Read more here: https://man7.org/linux/man-pages/man2/listen.2.html
 
 Example:
