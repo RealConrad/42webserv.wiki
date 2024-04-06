@@ -38,7 +38,7 @@ int bind(int sockfd, const struct sockaddr *addr, socklen_t addrlen);
 
 Read more here: https://man7.org/linux/man-pages/man2/bind.2.html
 
-What is the `sockaddr` data structure??
+What is the `sockaddr` data structure?? \
 The sockaddr structure is a generic descriptor for any type of socket operation in C/C++. It's used to specify socket addresses in network functions, such as `bind()`, `connect()`, `accept()`. However, ITS A GENERIC STRUCTURE!!  We would use `sockaddr_in` for IPv4 and `sockaddr_in6` for IPv6. These include additional fields for their address family. These specific structures can be cast to `sockaddr` when used with socket functions.
 ```cpp
 // System definition
