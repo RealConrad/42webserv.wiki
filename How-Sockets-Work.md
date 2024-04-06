@@ -11,7 +11,7 @@ Sockets are the "endpoints" of a 2 way communication channel.  We'll be using so
 6. Send/Receive Data: Use `send()/recv()` or `write()/read()` to send and receive data.
 7. Close the Socket: Use the `close()` function to close the socket when done.
 
-### socket()
+## socket()
 Creates a new socket
 ```cpp
 int socket(int domain, int type, int protocol);
@@ -27,7 +27,7 @@ Example:
 int sockfd = socket(AF_INET, SOCK_STREAM, 0); // returns the socket "file descriptor"
 ```
 
-### bind()
+## bind()
 Binds a socket to an address/port
 ```cpp
 int bind(int sockfd, const struct sockaddr *addr, socklen_t addrlen);
@@ -69,7 +69,7 @@ address.sin_port = htons(8080); // port number
 bind(sockfd, (struct sockaddr *)&address, sizeof(address));
 ```
 
-### listen()
+## listen()
 Marks the socket referred to by `sockfd` as a passive socket; that is, as a socket that will be used to accept incoming connection requests using `accept()`
 ```cpp
 int listen(int sockfd, int backlog);
@@ -79,7 +79,7 @@ int listen(int sockfd, int backlog);
 
 Read more here: https://man7.org/linux/man-pages/man2/listen.2.html
 
-### accept()
+## accept()
 Accepts a connection on a socket
 ```cpp
 int accept(int sockfd, struct sockaddr *addr, socklen_t *addrlen);
@@ -97,7 +97,7 @@ socklen_t client_addrlen = sizeof(client_address);
 int new_socket = accept(sockfd, (struct sockaddr *)&client_address, &client_addrlen);
 ```
 
-### connect()
+## connect()
 Initiates a connection on a socket
 
 ```cpp
@@ -128,7 +128,7 @@ inet_pton(AF_INET, "93.184.216.34", &serv_addr.sin_addr); // example.com IP
 close(sockfd); // Close the socket when done
 ```
 
-### send()/recv(), write(), read()
+## send()/recv(), write(), read()
 Used to send and receive data. `send()` and `recv()` are used with `TCP` sockets (`SOCK_STREAM`), and `write()` and `read()` can be used interchangeably.
 ```cpp
 ssize_t send(int sockfd, const void *buf, size_t len, int flags);
