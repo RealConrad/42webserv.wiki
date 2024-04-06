@@ -1,6 +1,6 @@
 # Summary of my findings on researching about sockets
 ## What Are Sockets?
-Sockets are the "endpoints" of a bidirectional (2 way) communications channel.  We'll be using sockets to handle network communications between the client (e.g., a web browser) and our server. For webserv we will use: `TCP` (Transmission Control Protocol) sockets, which provide a reliable, more secure way to communicate, ensuring data is sent successfully.
+Sockets are the "endpoints" of a 2 way communication channel.  We'll be using sockets to handle network communications between the client (e.g., a web browser) and our server. For webserv we will use: `TCP` (Transmission Control Protocol) sockets, which provide a reliable, more secure way to communicate, ensuring data is sent successfully.
 
 ## Basic overview of how you use sockets/manipulate them
 1. Create a Socket: Use the `socket()` function to create a socket.
