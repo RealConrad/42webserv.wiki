@@ -7,7 +7,7 @@ Sockets are the "endpoints" of a 2 way communication channel.  We'll be using so
 2. Bind the Socket (Server-Side): Use the `bind()` function to bind the socket to an address and port.
 3. Listen on the Socket (Server-Side): Use the `listen()` function to listen for incoming connections.
 4. Accept Connections (Server-Side): Use the `accept()` function to accept incoming connections.  This is where we would use `poll()` I think.
-5. Connect to a Server (Client-Side): Use the `connect()` function to connect to a server. (NOTE: SURE HOW TO SET THIS ONE UP, OR IF WE EVEN NEED TO??)
+5. Connect to a Server (Client-Side): Use the `connect()` function to connect to a server. (NOTE: NOT SURE HOW TO SET THIS ONE UP, OR IF WE EVEN NEED TO??)
 6. Send/Receive Data: Use `send()/recv()` or `write()/read()` to send and receive data.
 7. Close the Socket: Use the `close()` function to close the socket when done.
 
