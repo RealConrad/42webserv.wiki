@@ -133,10 +133,10 @@ ssize_t recv(int sockfd, void *buf, size_t len, int flags);
 ssize_t write(int fd, const void *buf, size_t count);
 ssize_t read(int fd, void *buf, size_t count);
 ```
-- sockfd/fd: The file descriptor of the socket.
-- buf: The buffer to send data from or receive data into.
-- len/count: The length of the buffer.
-- flags: A set of flags that modify the behavior of the send/recv operations.
+- `sockfd/fd`: The file descriptor of the socket.
+- `buf`: The buffer to send data from or receive data into.
+- `len/count`: The length of the buffer.
+- `flags`: A set of flags that modify the behavior of the send/recv operations.
 
 Example:
 ```cpp
