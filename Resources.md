@@ -6,6 +6,7 @@
 3. https://www.youtube.com/watch?v=Kc1kwm1WyVM&list=PLPUbh_UILtZW1spXkwszDBN9YhtB0tFKC
 4. https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
 5. https://docs.nginx.com/nginx/admin-guide/basic-functionality/managing-configuration-files/
+6. https://datatracker.ietf.org/doc/html/rfc2616
 
 
 ### Pretty good:
@@ -14,9 +15,6 @@
 3. https://m4nnb3ll.medium.com/webserv-building-a-non-blocking-web-server-in-c-98-a-42-project-04c7365e4ec7
 4. https://www.codequoi.com/en/sockets-and-network-programming-in-c/
 5. https://www.codeproject.com/Articles/452052/Build-Your-Own-Web-Server (Uses C#, but concepts should be similar)
-
-### Maybe?
-https://datatracker.ietf.org/doc/html/rfc2616
 
 ### Possibly useful? Didn't seem very helpful at first glance (5 part series): \
 Part 1: https://medium.com/@md.abir1203/nuts-and-bolts-of-a-http-webserver-94549992f660 \
